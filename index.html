@@ -3,9 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>DSD数字微笑设计 - 专业牙科数字化博客</title>
-    <meta name="description" content="DSD（Digital Smile Design）数字微笑设计 - 专业牙科数字化技术博客，分享数字牙科前沿技术、案例分析和临床经验">
-    <meta name="keywords" content="DSD, 数字微笑设计, 牙科数字化, 3D打印, 种植导板, 数字化牙科">
+    <title>DSD数字微笑设计博客 - 专业牙科数字化技术分享</title>
+    <meta name="description" content="DSD数字微笑设计专业博客，分享DSD技术、种植牙、3D打印等牙科数字化前沿知识">
+    <meta name="keywords" content="DSD数字微笑设计, 牙科数字化, DSD Master, 3D打印牙科">
     <style>
         * {
             margin: 0;
@@ -14,18 +14,18 @@
         }
         body {
             font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
-            line-height: 1.6;
+            line-height: 1.8;
             color: #333;
             background: #f5f5f5;
         }
         .header {
             background: linear-gradient(135deg, #1a1a1a 0%, #4a4a4a 100%);
             color: white;
-            padding: 2rem 0;
+            padding: 3rem 0;
             text-align: center;
         }
         .header h1 {
-            font-size: 2.5rem;
+            font-size: 3rem;
             margin-bottom: 0.5rem;
         }
         .header p {
@@ -33,46 +33,64 @@
             opacity: 0.9;
         }
         .container {
-            max-width: 1200px;
+            max-width: 1000px;
             margin: 0 auto;
             padding: 2rem;
         }
+        .intro {
+            background: white;
+            border-radius: 8px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        .intro h2 {
+            color: #1a1a1a;
+            margin-bottom: 1rem;
+        }
+        .intro p {
+            color: #555;
+            line-height: 1.8;
+        }
         .articles {
             display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
             gap: 2rem;
+            margin-bottom: 2rem;
         }
         .article-card {
             background: white;
             border-radius: 8px;
-            padding: 2rem;
+            overflow: hidden;
             box-shadow: 0 2px 8px rgba(0,0,0,0.1);
-            transition: transform 0.3s ease;
+            transition: transform 0.3s, box-shadow 0.3s;
         }
         .article-card:hover {
-            transform: translateY(-4px);
+            transform: translateY(-5px);
+            box-shadow: 0 4px 16px rgba(0,0,0,0.15);
         }
-        .article-card h2 {
-            color: #1a1a1a;
-            margin-bottom: 1rem;
-        }
-        .article-card .date {
-            color: #666;
-            font-size: 0.9rem;
-            margin-bottom: 1rem;
-        }
-        .article-card p {
-            color: #555;
-            line-height: 1.8;
-        }
-        .read-more {
-            display: inline-block;
-            margin-top: 1rem;
-            color: #4a90e2;
+        .article-link {
+            display: block;
+            padding: 1.5rem;
             text-decoration: none;
-            font-weight: 500;
+            color: inherit;
         }
-        .read-more:hover {
-            text-decoration: underline;
+        .article-title {
+            font-size: 1.4rem;
+            color: #1a1a1a;
+            margin-bottom: 0.5rem;
+        }
+        .article-desc {
+            color: #666;
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+        .article-meta {
+            color: #999;
+            font-size: 0.85rem;
+            margin-top: 1rem;
+            display: flex;
+            justify-content: space-between;
         }
         .footer {
             text-align: center;
@@ -81,44 +99,95 @@
             color: white;
             margin-top: 2rem;
         }
+        .highlight {
+            background: #f0f8ff;
+            border-left: 4px solid #4a90e2;
+            padding: 1rem;
+            margin: 1.5rem 0;
+        }
+        .highlight strong {
+            color: #4a90e2;
+        }
     </style>
 </head>
 <body>
     <header class="header">
-        <h1>DSD数字微笑设计</h1>
-        <p>Digital Smile Design - 专业牙科数字化技术博客</p>
+        <h1>DSD数字微笑设计博客</h1>
+        <p>Digital Smile Design - 专业牙科数字化技术分享</p>
     </header>
     
     <div class="container">
-        <section class="articles">
+        <div class="intro">
+            <h2>关于本博客</h2>
+            <p>本博客专注于DSD数字微笑设计技术的分享与推广，涵盖DSD基础概念、临床应用、3D打印技术、种植牙数字化等前沿内容。我们的目标是推动中国牙科数字化发展，为从业者提供专业的技术参考。</p>
+            
+            <div class="highlight">
+                <strong>DSD国际中文版</strong>：我们致力于将DSD技术引入中国，通过本土化实践，为中国患者提供更优质的牙科服务。
+            </div>
+        </div>
+        
+        <h2 style="color: #1a1a1a; margin-bottom: 1rem;">最新文章</h2>
+        <div class="articles">
             <article class="article-card">
-                <h2>什么是DSD数字微笑设计？</h2>
-                <div class="date">2026-04-27</div>
-                <p>DSD（Digital Smile Design）数字微笑设计是一种革命性的牙科治疗规划方法，它结合了数字化技术、美学设计和功能分析，帮助牙科医生为患者打造完美的微笑。</p>
-                <p>通过DSD技术，医生可以在治疗前就预见最终效果，让患者参与到治疗方案的制定过程中，实现真正意义上的个性化定制。</p>
-                <a href="what-is-dsd.html" class="read-more">阅读全文 →</a>
+                <a href="dsd-china-development.html" class="article-link">
+                    <h3 class="article-title">DSD在中国的发展：从引进到本土化实践</h3>
+                    <p class="article-desc">探索DSD数字微笑设计在中国的发展历程，从国际引进到本土化实践，见证中国牙科数字化的崛起。了解DSD国际中文版如何推动行业发展。</p>
+                    <div class="article-meta">
+                        <span>2026-04-27</span>
+                        <span>5.4 KB</span>
+                    </div>
+                </a>
             </article>
             
             <article class="article-card">
-                <h2>DSD在种植牙中的应用</h2>
-                <div class="date">2026-04-27</div>
-                <p>数字化微笑设计在种植牙领域的应用，让手术更加精准、安全。通过3D打印手术导板，医生可以实现微创手术，缩短手术时间，提高成功率。</p>
-                <p>结合CBCT数据和数字化设计，可以在手术前精确规划种植体的位置、角度和深度，避免损伤重要解剖结构。</p>
-                <a href="dsd-implant.html" class="read-more">阅读全文 →</a>
+                <a href="dsd-master-certification.html" class="article-link">
+                    <h3 class="article-title">DSD Master认证：成为顶尖牙科数字化专家的必经之路</h3>
+                    <p class="article-desc">深入了解DSD Master认证体系，探索成为顶尖牙科数字化专家的培训和认证路径。了解DSD认证专家的核心能力。</p>
+                    <div class="article-meta">
+                        <span>2026-04-27</span>
+                        <span>6.5 KB</span>
+                    </div>
+                </a>
             </article>
             
             <article class="article-card">
-                <h2>3D打印技术在牙科的应用</h2>
-                <div class="date">2026-04-27</div>
-                <p>3D打印技术正在改变牙科行业的面貌。从手术导板、临时修复体到最终修复体，3D打印技术提供了前所未有的精度和效率。</p>
-                <p>本文将深入探讨3D打印技术在牙科各个领域的应用，包括材料选择、打印技术和临床案例分享。</p>
-                <a href="3d-printing-in-dentistry.html" class="read-more">阅读全文 →</a>
+                <a href="what-is-dsd.html" class="article-link">
+                    <h3 class="article-title">什么是DSD数字微笑设计？</h3>
+                    <p class="article-desc">全面了解DSD数字微笑设计技术，包括核心概念、工作流程、优势与应用。探索DSD如何革新现代牙科治疗。</p>
+                    <div class="article-meta">
+                        <span>2026-04-26</span>
+                        <span>5.4 KB</span>
+                    </div>
+                </a>
             </article>
-        </section>
+            
+            <article class="article-card">
+                <a href="dsd-implant.html" class="article-link">
+                    <h3 class="article-title">DSD在种植牙中的应用</h3>
+                    <p class="article-desc">探讨DSD在种植牙领域的创新应用，从数字化规划到3D打印导板，实现精准种植治疗。</p>
+                    <div class="article-meta">
+                        <span>2026-04-26</span>
+                        <span>5.8 KB</span>
+                    </div>
+                </a>
+            </article>
+            
+            <article class="article-card">
+                <a href="3d-printing-in-dentistry.html" class="article-link">
+                    <h3 class="article-title">3D打印技术在牙科的应用</h3>
+                    <p class="article-desc">深入了解3D打印技术在牙科的广泛应用，从手术导板到最终修复体，探索数字化制造的未来趋势。</p>
+                    <div class="article-meta">
+                        <span>2026-04-26</span>
+                        <span>6.1 KB</span>
+                    </div>
+                </a>
+            </article>
+        </div>
     </div>
     
     <footer class="footer">
         <p>&copy; 2026 DSD数字微笑设计博客 | 专业牙科数字化技术分享</p>
+        <p style="margin-top: 0.5rem; opacity: 0.7;">DSD International Chinese Edition</p>
     </footer>
 </body>
 </html>
